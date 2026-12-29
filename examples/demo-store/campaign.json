@@ -1,0 +1,73 @@
+{
+  "name": "Arc Lamp US",
+  "brand": "Northbeam Lamps",
+  "currency": "USD",
+  "countries": ["US"],
+  "goal": "clicks",
+  "event": "order_created",
+  "daily_budget": 25,
+  "target": 1.5,
+  "groups": [
+    {
+      "name": "Looks dark on video calls",
+      "situation": "Works from home, just saw their own face on a call, wants to fix it this week.",
+      "url": "http://northbeam.example/guides/dark-on-video-calls.html",
+      "image": "images/video-call.jpg",
+      "hints": [
+        "Remote worker who looks dark or yellow on video calls and wants a lamp that fixes it",
+        "Dimmable desk lamp made for video calls, 1,000 lumens and 95 CRI so skin looks natural",
+        "Someone setting up a home office who needs better light on their face before a job interview"
+      ],
+      "ads": [
+        {"title": "Look good on video calls", "text": "A desk lamp with 95 CRI, so skin looks like skin.", "why": "the result"},
+        {"title": "Too dark on calls?", "text": "Dimmable, 1,000 lumens. $129 with free US shipping.", "why": "the problem, then the price"},
+        {"title": "Made for video calls", "text": "Try the Arc Lamp for 30 days. 2-year warranty.", "why": "no risk"}
+      ]
+    },
+    {
+      "name": "Glasses glare on calls",
+      "situation": "Wears glasses, their screen shows in the lenses, wants a light they can move.",
+      "url": "http://northbeam.example/guides/glasses-glare-on-calls.html",
+      "image": "images/glasses.jpg",
+      "hints": [
+        "Person who wears glasses and needs a desk lamp they can move to the side to stop glare on calls",
+        "Dimmable lamp that moves above and to the side, for people whose glasses reflect their screen"
+      ],
+      "ads": [
+        {"title": "Glasses glare on calls?", "text": "A lamp that moves to the side and dims. $129.", "why": "the problem"},
+        {"title": "A lamp for glasses wearers", "text": "Light from the side bounces away from the camera.", "why": "why it works"},
+        {"title": "Stop the screen glare", "text": "Dims, moves, 95 CRI. 30 days to send it back.", "why": "no risk"}
+      ]
+    },
+    {
+      "name": "Good lamp under $150",
+      "situation": "Has a budget, is ready to pick one today.",
+      "url": "http://northbeam.example/guides/dimmable-lamp-under-150.html",
+      "image": "images/evening.jpg",
+      "hints": [
+        "Shopper ready to buy a dimmable desk lamp with a budget of $150",
+        "Dimmable desk lamp for $129 with free US shipping, fits desks up to 60 inches"
+      ],
+      "ads": [
+        {"title": "Dimmable lamp for $129", "text": "95 CRI, 1,000 lumens, free shipping in the US.", "why": "the price"},
+        {"title": "A desk lamp under $150", "text": "30-day returns and a 2-year warranty included.", "why": "no risk"},
+        {"title": "Lights a 60-inch desk", "text": "Warm to cool light, 2700K to 5000K. $129.", "why": "the fit"}
+      ]
+    },
+    {
+      "name": "Small desk, folds away",
+      "situation": "Works at a kitchen table or a shared desk and needs to clear it every evening.",
+      "url": "http://northbeam.example/products/arc-lamp.html",
+      "image": "images/small-desk.jpg",
+      "hints": [
+        "Someone who works at a small or shared desk and needs a lamp that folds away at the end of the day",
+        "Folding desk lamp with a dimmer, in stock and shipping in 2 days"
+      ],
+      "ads": [
+        {"title": "A lamp that folds away", "text": "Bright for calls, gone when you're done. $129.", "why": "the fit"},
+        {"title": "Small desk? This folds.", "text": "The Arc Lamp. In stock, ships in 2 days.", "why": "the speed"},
+        {"title": "The folding desk lamp", "text": "1,000 lumens. 30-day returns, 2-year warranty.", "why": "no risk"}
+      ]
+    }
+  ]
+}

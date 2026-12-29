@@ -1,0 +1,4 @@
+interface:
+  display_name: "chatgpt-ads-setup"
+  short_description: "Write your ChatGPT ads from your website"
+  default_prompt: "Use $chatgpt-ads-setup to set up ChatGPT ads for my website."

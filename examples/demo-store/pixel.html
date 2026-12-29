@@ -1,0 +1,26 @@
+<!-- 1. On every page, high up in <head>. Get YOUR-PIXEL-ID in Ads Manager > Conversions.
+     If you ask for cookie consent, load this only after a yes. -->
+<script>
+  (function (w, d, s, u) {
+    if (w.oaiq) return;
+    var q = function () { q.q.push(arguments); };
+    q.q = [];
+    w.oaiq = q;
+    var js = d.createElement(s);
+    js.async = true;
+    js.src = u;
+    var f = d.getElementsByTagName(s)[0];
+    f.parentNode.insertBefore(js, f);
+  })(window, document, "script", "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+  oaiq("init", { pixelId: "YOUR-PIXEL-ID" });
+</script>
+
+<!-- 2. Only when someone pays. Put it on the page people see right after, never on the button. -->
+<script>
+  // amount is a whole number in cents: 12900 means $129.00.
+  oaiq("measure", "order_created", {
+    "type": "contents",
+    "amount": "PUT-THE-REAL-TOTAL-HERE",
+    "currency": "USD"
+  });
+</script>

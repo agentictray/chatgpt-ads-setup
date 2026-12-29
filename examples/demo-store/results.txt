@@ -1,0 +1,16 @@
+The most you can pay for a sale: $75.00
+
+PAUSE     Good lamp under $150 / Dimmable lamp for $129
+          $281.40, 201 clicks, 0 sold. No sale for what it cost
+NOT SHOWN Small desk, folds away / The folding desk lamp
+          $0.00, 0 clicks, 0 sold. ChatGPT hasn't shown it. Check its status, then its hints
+WAIT      Looks dark on video calls / Too dark on calls?
+          $229.60, 164 clicks, 1 sold. Too early to tell
+WAIT      Small desk, folds away / A lamp that folds away
+          $30.10, 22 clicks, 0 sold. Too early to tell
+KEEP      Looks dark on video calls / Look good on video calls
+          $254.80, 186 clicks, 5 sold. Under your limit
+KEEP      Glasses glare on calls / Glasses glare on calls?
+          $121.50, 98 clicks, 3 sold. Under your limit, but it's early
+
+All of it: $917.40, 9 sold, $101.93 each. That's over your limit of $75.00.

@@ -1,0 +1,16 @@
+{
+ "currency": "USD",
+ "profit": 75.0,
+ "rate": 2.0,
+ "close": 100,
+ "keep": 0,
+ "per_result": 75.0,
+ "per_click": 1.5,
+ "clicks": 149,
+ "test_cost": 223.5,
+ "daily": 25,
+ "days": 9,
+ "verdict": "tight",
+ "why": "Most US tests we found paid $3 or more for a click. You need cheap clicks or a page that sells better. Test small.",
+ "guess": false
+}

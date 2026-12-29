@@ -1,0 +1,64 @@
+
+http://northbeam.example/guides/dark-on-video-calls.html
+  OK   robots.txt: OAI-AdsBot is allowed
+  OK   Firewall: a visit with its name got the page (200)
+  OK   Page text: 264 words before JavaScript runs
+  OK   Final address: it stays on your site
+  OK   Click tag: the tag that counts sales stays on
+  LOOK Tracking code: OpenAI's pixel isn't in the HTML
+       Paste pixel.html before you spend. Skip this if a tag manager loads it.
+  FIX  Site icon: no favicon found
+       Add one. It's part of your brand review.
+
+http://northbeam.example/guides/glasses-glare-on-calls.html
+  OK   robots.txt: OAI-AdsBot is allowed
+  OK   Firewall: a visit with its name got the page (200)
+  OK   Page text: 216 words before JavaScript runs
+  OK   Final address: it stays on your site
+  OK   Click tag: the tag that counts sales stays on
+  LOOK Tracking code: OpenAI's pixel isn't in the HTML
+       Paste pixel.html before you spend. Skip this if a tag manager loads it.
+  FIX  Site icon: no favicon found
+       Add one. It's part of your brand review.
+
+http://northbeam.example/guides/dimmable-lamp-under-150.html
+  OK   robots.txt: OAI-AdsBot is allowed
+  OK   Firewall: a visit with its name got the page (200)
+  OK   Page text: 189 words before JavaScript runs
+  OK   Final address: it stays on your site
+  OK   Click tag: the tag that counts sales stays on
+  LOOK Tracking code: OpenAI's pixel isn't in the HTML
+       Paste pixel.html before you spend. Skip this if a tag manager loads it.
+  FIX  Site icon: no favicon found
+       Add one. It's part of your brand review.
+
+http://northbeam.example/products/arc-lamp.html
+  OK   robots.txt: OAI-AdsBot is allowed
+  OK   Firewall: a visit with its name got the page (200)
+  OK   Page text: 131 words before JavaScript runs
+  OK   Final address: it stays on your site
+  OK   Click tag: the tag that counts sales stays on
+  LOOK Tracking code: OpenAI's pixel isn't in the HTML
+       Paste pixel.html before you spend. Skip this if a tag manager loads it.
+  FIX  Site icon: no favicon found
+       Add one. It's part of your brand review.
+
+4 to fix before you pay for a click.
+The robot's visit is a test with its name, not OpenAI itself. Your firewall log shows what really happens.
+
+The most you can pay per click   $1.50
+The most you can pay per sale    $75.00
+Clicks before you can judge it   149
+What that test costs             $223.50 at your limit, 9 days at $25.00 a day
+
+Most US tests we found paid $3 or more for a click. You need cheap clicks or a page that sells better. Test small.
+149 clicks with no sale means your 2% guess is almost surely too high.
+
+LOOK  group 1 (Looks dark on video calls): its page has something to fix first (no favicon found)
+LOOK  group 2 (Glasses glare on calls): its page has something to fix first (no favicon found)
+LOOK  group 3 (Good lamp under $150): its page has something to fix first (no favicon found)
+LOOK  group 4 (Small desk, folds away): its page has something to fix first (no favicon found)
+
+Ready: 4 situations, 12 ads, every length and price checked.
+I can't check what a sentence means. Read each ad next to its page before you launch.
+Open chatgpt-ads/launch.html

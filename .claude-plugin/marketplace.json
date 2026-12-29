@@ -1,0 +1,14 @@
+{
+  "name": "chatgpt-ads-setup",
+  "owner": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "plugins": [
+    {
+      "name": "chatgpt-ads-setup",
+      "source": "./",
+      "description": "Give it your website. It writes your whole ChatGPT ads campaign, ready to launch."
+    }
+  ]
+}

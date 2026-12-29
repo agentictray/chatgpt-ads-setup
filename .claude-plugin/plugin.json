@@ -1,0 +1,18 @@
+{
+  "name": "chatgpt-ads-setup",
+  "version": "1.0.3",
+  "description": "Give it your website. It writes your whole ChatGPT ads campaign: the ads, the settings, the tracking code and the most you can pay for a click.",
+  "author": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "homepage": "https://github.com/agentictray/chatgpt-ads-setup",
+  "license": "MIT",
+  "keywords": [
+    "chatgpt-ads",
+    "openai-ads",
+    "ads",
+    "marketing",
+    "ai-agents"
+  ]
+}
